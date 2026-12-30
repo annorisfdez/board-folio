@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://annoris.github.io/board-folio/">
-    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Demo-%E2%86%92%20annoris.github.io%2Fboard-folio-D97706?style=for-the-badge&labelColor=14110E" alt="Launch BOARD FOLIO" />
+  <a href="https://annorisfdez.github.io/board-folio/">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Demo-%E2%86%92%20annorisfdez.github.io%2Fboard-folio-D97706?style=for-the-badge&labelColor=14110E" alt="Launch BOARD FOLIO" />
   </a>
 </p>
 
@@ -23,7 +23,7 @@
 ## Live Motion Preview
 
 <p align="center">
-  <a href="https://annoris.github.io/board-folio/">
+  <a href="https://annorisfdez.github.io/board-folio/">
     <img src="board-folio-demo.gif" alt="BOARD FOLIO animated walkthrough preview" width="100%" />
   </a>
 </p>
@@ -70,7 +70,7 @@
 ## Run Locally
 
 ```bash
-git clone https://github.com/annoris/board-folio.git
+git clone https://github.com/annorisfdez/board-folio.git
 cd board-folio
 bun run dev
 ```
@@ -78,5 +78,5 @@ bun run dev
 ---
 
 <p align="center">
-  <strong>BOARD FOLIO</strong> · <a href="https://github.com/annoris/board-folio">GitHub Repository</a> · <a href="https://annoris.github.io/board-folio/">Live Demo</a>
+  <strong>BOARD FOLIO</strong> · <a href="https://github.com/annorisfdez/board-folio">GitHub Repository</a> · <a href="https://annorisfdez.github.io/board-folio/">Live Demo</a>
 </p>
